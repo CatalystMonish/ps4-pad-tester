@@ -1,0 +1,7 @@
+build/
+dist/
+*.pkg
+*.elf
+*.oelf
+*.o
+.DS_Store
